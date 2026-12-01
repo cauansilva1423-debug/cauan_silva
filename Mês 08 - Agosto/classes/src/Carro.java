@@ -1,7 +1,7 @@
 import java.time.LocalDate;
 import java.time.Year;
 
-public class Carro {
+public class Carro  {
 
     private String marca;
     private String modelo;

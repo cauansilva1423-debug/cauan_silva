@@ -54,9 +54,7 @@ public class Revendedora {
 
         for (Carro carro : carros) {
 
-            if (carro.getMarca().equalsIgnoreCase(marca) &&
-                    carro.getPreco() >= valorX &&
-                    carro.getPreco() <= valorY) {
+            if (carro.getMarca().equalsIgnoreCase(marca) && carro.getPreco() >= valorX && carro.getPreco() <= valorY) {
 
                 encontrados.add(carro);
             }
