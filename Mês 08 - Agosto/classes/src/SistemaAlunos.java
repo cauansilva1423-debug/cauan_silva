@@ -28,7 +28,7 @@ public class SistemaAlunos {
     public Alunos buscarPorMatricula(String matricula) {
         for (Alunos a : aluno) {
             if (a.getMatricula().equals(matricula)) {
-                return a;
+                return a ;
             }
         }
 

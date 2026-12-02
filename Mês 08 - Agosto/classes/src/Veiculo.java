@@ -50,7 +50,7 @@ public class Veiculo {
     }
 
     public double getPreco() {
-        return preco;
+        return preco; 
     }
 
     public void setPreco(double preco) {
